@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Analyzer",
+  "description": "Analyze your resume with AI to get ATS scores, skill gaps, and improvement suggestions.",
+  "requestFramePermissions": []
+}
